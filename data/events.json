@@ -128,6 +128,39 @@
   "country": "JP"
  },
  {
+  "id": "fig-18569",
+  "source": "fig",
+  "name": "Vera Caslavska Grand Prix 2026",
+  "start": "2026-11-28",
+  "end": "2026-11-28",
+  "place": "Brno (CZE)",
+  "url": "https://www.gymnastics.sport/site/events/detail.php?id=18569",
+  "has_results": false,
+  "level": "senior",
+  "files": [
+   {
+    "label": "1_Directives-en",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_22574",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "2_All forms-en",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_22575",
+    "kind": "info",
+    "ext": "zip"
+   },
+   {
+    "label": "3_Apparatus list",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_22576",
+    "kind": "info",
+    "ext": "pdf"
+   }
+  ],
+  "v": 3,
+  "country": "CZ"
+ },
+ {
   "id": "jga-event-10500",
   "source": "jga",
   "name": "第21回フューチャーカップ",
@@ -141,6 +174,66 @@
   "v": 3,
   "settled": false,
   "country": "AT"
+ },
+ {
+  "id": "fig-18794",
+  "source": "fig",
+  "name": "9th Mediterranean Championships",
+  "start": "2026-11-27",
+  "end": "2026-11-29",
+  "place": "Thessaloniki (GRE)",
+  "url": "https://www.gymnastics.sport/site/events/detail.php?id=18794",
+  "has_results": false,
+  "level": "senior",
+  "files": [
+   {
+    "label": "1_Directives-en",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24221",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "2_Apparatus list",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24222",
+    "kind": "info",
+    "ext": "pdf"
+   }
+  ],
+  "v": 3,
+  "country": "GR"
+ },
+ {
+  "id": "fig-18745",
+  "source": "fig",
+  "name": "Junior South American Championships 2026",
+  "start": "2026-11-27",
+  "end": "2026-11-29",
+  "place": "Santa Cruz (BOL)",
+  "url": "https://www.gymnastics.sport/site/events/detail.php?id=18745",
+  "has_results": false,
+  "level": "senior",
+  "files": [
+   {
+    "label": "1_Directives-en",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_23979",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "1_Directives-es",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_23980",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "2_Apparatus list",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_23981",
+    "kind": "info",
+    "ext": "pdf"
+   }
+  ],
+  "v": 3,
+  "country": "BO"
  },
  {
   "id": "fig-18690",
