@@ -56,6 +56,12 @@
     "ext": "pdf"
    },
    {
+    "label": "男子種目別予選演技順",
+    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261203_MAG_Appq_order.pdf",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
     "label": "座席図",
     "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/AG_80th_alljapan_seat1-2.pdf",
     "kind": "info",
@@ -92,7 +98,7 @@
     "ext": "pdf"
    },
    {
-    "label": "男子 種目別 出場有資格者 （11月６日更新）",
+    "label": "男子 種目別 出場有資格者 （11月6日更新）",
     "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/11/AG_MAG_80th_kojinsogoyushikakusya_1106.pdf",
     "kind": "info",
     "ext": "pdf"
@@ -158,6 +164,8 @@
    }
   ],
   "v": 3,
+  "fetched": false,
+  "results_url": null,
   "country": "CZ"
  },
  {
@@ -169,8 +177,15 @@
   "place": "オーストリア・リンツ",
   "url": "#",
   "level": "senior",
-  "files": [],
-  "has_results": false,
+  "files": [
+   {
+    "label": "第21回フューチャーカップ結果",
+    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261127_AUT_21st_Future_Cup.pdf",
+    "kind": "result",
+    "ext": "pdf"
+   }
+  ],
+  "has_results": true,
   "v": 3,
   "settled": false,
   "country": "AT"
@@ -200,6 +215,8 @@
    }
   ],
   "v": 3,
+  "fetched": false,
+  "results_url": null,
   "country": "GR"
  },
  {
@@ -233,7 +250,36 @@
    }
   ],
   "v": 3,
+  "fetched": false,
+  "results_url": null,
   "country": "BO"
+ },
+ {
+  "id": "fig-18767",
+  "source": "fig",
+  "name": "XXXIV Campeonato Sudamericano",
+  "start": "2026-11-17",
+  "end": "2026-11-23",
+  "place": "Lima (PER)",
+  "url": "https://www.gymnastics.sport/site/events/detail.php?id=18767",
+  "has_results": false,
+  "level": "senior",
+  "files": [
+   {
+    "label": "1_Directives-en",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24575",
+    "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "2_Apparatus list",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24576",
+    "kind": "info",
+    "ext": "pdf"
+   }
+  ],
+  "v": 3,
+  "country": "PE"
  },
  {
   "id": "fig-18690",
