@@ -56,6 +56,18 @@
     "ext": "pdf"
    },
    {
+    "label": "第80回全日本体操団体選手権男子結果",
+    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261205_MAG_Team_results.pdf",
+    "kind": "result",
+    "ext": "pdf"
+   },
+   {
+    "label": "第80回全日本体操種目別選手権男女決勝結果",
+    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+    "kind": "result",
+    "ext": "pdf"
+   },
+   {
     "label": "大会概要(PDFファイル)",
     "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/11/AG_80th_-alljapan_team_directeive_1109.pdf",
     "kind": "info",
@@ -75,7 +87,7 @@
    },
    {
     "label": "男子種目別決勝演技順",
-    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_MAG_Appf_order.pdf",
+    "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_MAG_Appf_order2.pdf",
     "kind": "info",
     "ext": "pdf"
    },
