@@ -40,6 +40,21 @@
   "country": "JP"
  },
  {
+  "id": "jga-event-11504",
+  "source": "jga",
+  "name": "第43回全国高等学校体操競技選抜大会",
+  "start": "2027-03-21",
+  "end": "2027-03-21",
+  "place": "アスリートタウン延岡アリーナ",
+  "url": "#",
+  "level": "junior",
+  "files": [],
+  "has_results": false,
+  "v": 3,
+  "settled": false,
+  "country": "JP"
+ },
+ {
   "id": "jga-event-0-10",
   "source": "jga",
   "name": "第80回全日本体操団体選手権・第80回全日本体操種目別選手権",
@@ -191,6 +206,12 @@
     "url": "https://www.gymnastics.sport/asset.php?id=fidb_22576",
     "kind": "info",
     "ext": "pdf"
+   },
+   {
+    "label": "Results book (Media)",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24650",
+    "kind": "result",
+    "ext": "pdf"
    }
   ],
   "v": 3,
@@ -340,6 +361,12 @@
     "label": "2_Apparatus list",
     "url": "https://www.gymnastics.sport/asset.php?id=fidb_23482",
     "kind": "info",
+    "ext": "pdf"
+   },
+   {
+    "label": "Results book (Media)",
+    "url": "https://www.gymnastics.sport/asset.php?id=fidb_24653",
+    "kind": "result",
     "ext": "pdf"
    }
   ],
